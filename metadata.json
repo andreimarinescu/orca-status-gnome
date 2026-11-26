@@ -1,0 +1,6 @@
+{
+  "uuid": "orca-status@andrei.local",
+  "name": "Orca Status",
+  "description": "Top-bar pills showing how many Orca agents need you, are done, or are working.",
+  "shell-version": ["51"]
+}

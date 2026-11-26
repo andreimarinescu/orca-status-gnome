@@ -1,0 +1,64 @@
+.orca-status-box {
+  spacing: 10px;
+}
+
+.orca-pill {
+  spacing: 5px;
+}
+
+.orca-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.orca-needs {
+  background-color: #ff6b6b;
+  box-shadow: 0 0 6px 0 rgba(255, 107, 107, 0.7);
+}
+
+.orca-done,
+.orca-stale {
+  background-color: #3ddbb4;
+}
+
+.orca-working {
+  background-color: #6ea8fe;
+}
+
+.orca-idle {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.orca-offline {
+  width: 5px;
+  height: 5px;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+}
+
+.orca-count {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.orca-menu-header {
+  font-weight: bold;
+}
+
+.orca-row {
+  spacing: 12px;
+  min-width: 320px;
+}
+
+.orca-row-workspace {
+  font-weight: bold;
+}
+
+.orca-row-title,
+.orca-row-age {
+  font-size: smaller;
+}
+
+.orca-row-age {
+  font-feature-settings: "tnum";
+}
