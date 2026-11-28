@@ -6,6 +6,22 @@ A GNOME Shell top-bar indicator for [Orca](https://github.com/stablyai/orca), St
 - **The dropdown** lists agents by urgency. Click one to jump to its terminal in Orca.
 - **Tokens today** shows today's total from [ccusage](https://github.com/ryoppippi/ccusage), including cache tokens. It refreshes when the menu opens, every 15 s while it stays open, or when you click the row.
 
+## Preview
+
+Top bar with two agents that need you, one done and three working:
+
+<img src="screenshots/pills.png" width="234" alt="Top bar pills: 2 need you, 1 done, 3 working">
+
+The dropdown. The dimmed row is a done agent older than 30 minutes, and the green chip shows tokens used since you last opened the menu:
+
+<img src="screenshots/menu.png" width="437" alt="Dropdown listing agents by urgency, with today's token total">
+
+While Orca isn't running:
+
+<img src="screenshots/offline.png" width="234" alt="Hollow grey dot while Orca isn't running">
+
+The agents and token counts in these screenshots are made up.
+
 ## Requirements
 
 - GNOME Shell 51.
