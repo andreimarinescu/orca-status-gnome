@@ -20,8 +20,6 @@ While Orca isn't running:
 
 <img src="screenshots/offline.png" width="234" alt="Hollow grey dot while Orca isn't running">
 
-The agents and token counts in these screenshots are made up.
-
 ## Requirements
 
 - GNOME Shell 51.
