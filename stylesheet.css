@@ -62,3 +62,27 @@
 .orca-row-age {
   font-feature-settings: "tnum";
 }
+
+.orca-usage {
+  spacing: 8px;
+}
+
+.orca-usage-caption {
+  font-size: smaller;
+}
+
+.orca-usage-value {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.orca-usage-delta {
+  font-size: smaller;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+  color: #3ddbb4;
+}
+
+.orca-usage-spinner {
+  icon-size: 12px;
+}

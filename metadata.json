@@ -1,6 +1,6 @@
 {
   "uuid": "orca-status@andrei.local",
   "name": "Orca Status",
-  "description": "Top-bar pills showing how many Orca agents need you, are done, or are working.",
+  "description": "Top-bar pills showing how many Orca agents need you, are done, or are working, plus today's token total from ccusage (run locally, only while the menu is open).",
   "shell-version": ["51"]
 }

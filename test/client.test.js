@@ -6,6 +6,10 @@ import {
     OrcaClient, ProtocolError, RpcError, TransientError, UntrustedSocketError,
 } from '../orcaClient.js';
 
+if (!GLib.get_user_config_dir().startsWith(GLib.get_tmp_dir())) {
+    printerr('run via test/run.sh: XDG_CONFIG_HOME must be a temp dir');
+    System.exit(2);
+}
 const CONFIG = GLib.build_filenamev([GLib.get_user_config_dir(), 'orca']);
 const RUNTIME_FILE = GLib.build_filenamev([CONFIG, 'orca-runtime.json']);
 const SHIM_DIR = GLib.build_filenamev([CONFIG, 'linux-orca-cli-shim']);
